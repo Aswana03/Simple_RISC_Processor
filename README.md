@@ -1,4 +1,4 @@
-# 🧠 Simple RISC Processor – RTL to GDSII Flow
+# 🧠 Simple RISC Processor – RTL to GDS ASIC Flow
 
 This project demonstrates the complete ASIC design flow of a Simple RISC Processor from RTL design to Physical Design using industry-standard tools.
 
@@ -35,7 +35,7 @@ This project demonstrates the complete ASIC design flow of a Simple RISC Process
 - Verified functionality using simulation
 
 ### 📸 Output:
-![RTL Simulation](images/week1_waveform.png)
+![RTL Simulation](week1_rtl/images/vivado_waveform.png)
 
 ✔ RTL verified successfully
 
@@ -52,7 +52,7 @@ This project demonstrates the complete ASIC design flow of a Simple RISC Process
 - MUX: **54**
 
 ### 📸 Output:
-![Yosys Output](images/week2_yosys.png)
+![Yosys Output](week2_synthesis/images/yosys_output.png)
 
 ✔ Synthesis completed successfully
 
@@ -70,7 +70,7 @@ This project demonstrates the complete ASIC design flow of a Simple RISC Process
 - Slack: **+9.38 ns (MET)**
 
 ### 📸 Output:
-![Week3 Slack](images/week3_slack.png)
+![Week3 Slack](week3_physical/images/week3_slack.png)
 
 ✔ Timing constraints satisfied
 
@@ -85,7 +85,7 @@ This project demonstrates the complete ASIC design flow of a Simple RISC Process
 - Slack: **+19.38 ns (MET)**
 
 ### 📸 Output:
-![Week4 Slack](images/week4_slack.png)
+![Week4 Slack](week4_comparison/images/week4_slack.png)
 
 ---
 
